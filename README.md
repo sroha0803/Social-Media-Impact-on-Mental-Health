@@ -1,9 +1,9 @@
 # Social-Media-Impact-on-Mental-Health
 Machine Learning final project
 
-Title: (e.g., Learning from medical images using neural networks).
+Title: Predicting Teen Depression from Daily Behaviors
 
-Abstract: In several sentences, summarize your project (e.g., think of a Tweet).
+Abstract (unfinished): We study whether combinations of social media use, sleep, stress and anxiety can identify teenagers at risk of depression. Using a kaggle dataset of 1200 teens aged 13-19, we compare multiple models such as LDA, QDA, lasso, and logistic regression with tree based models such as decision trees, random forest, and boosting. Because only 31 teens were depressed, we use CV and evaluate on AUC instead of accuracy. xxx perfomed best, and xxx predictors were the most consistent across models.
 
 Documentation:
 

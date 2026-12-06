@@ -27,6 +27,8 @@ We are using the _Teen Mental Health Dataset_ from Kaggle, which contains survey
 
 Only 31 of the 1200 teens (2.6%) are labeled depressed. The three categorical predictors are evenly split. Gender is 615 male and 585 female. Platform is Instagram 411, TikTok 398 and both 391. Social interaction level is low 415, medium 416 and high 369.
 
+For modeling, we encoded gender as a 0/1 indicator (male), social interaction level as an ordered variable (low = 0, medium = 1, high = 2), and platform as two indicators (Instagram and TikTok, with "both" as the baseline). This gives 13 model features.
+
 Describe the experimental setup, including what models you are going to run, what parameters you plan to use, and what computing environment you will execute on.
 Describe the problem setup (e.g., for neural networks, describe the network that you are going to use in the experiments).
 

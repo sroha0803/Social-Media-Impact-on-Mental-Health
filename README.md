@@ -48,4 +48,10 @@ Supplementary results: Describe the parameter choices you have made while runnin
 
 ### Conclusion: In several sentences, summarize what you have done in this project.
 
-### References: Put any links, papers, blog posts, or GitHub repositories that you have borrowed from/found useful here.
+### References: 
+
+1. Mao, L., He, R., Zhang, S., Ge, Y., Xu, E., Chen, Y., Cong, G., Miao, H., Jiang, Y., and Zhu, H. (2026). Impact of the Interaction Between Screen Time and Activity Interests on Adolescent Depression Risk: Construction of a Predictive Model Based on Machine Learning. Actas Españolas de Psiquiatría 54, 500–515. https://doi.org/10.62641/aep.v54i2.2068.
+2. Kelly, Y., Zilanawala, A., Booker, C., and Sacker, A. (2018). Social Media Use and Adolescent Mental Health: Findings From the UK Millennium Cohort Study. eClinicalMedicine 6, 59–68. https://doi.org/10.1016/j.eclinm.2018.12.005.
+3. Hall, J.A., and Liu, D. (2022). Social media use, social displacement, and well-being. Current Opinion in Psychology 46, 101339. https://doi.org/10.1016/j.copsyc.2022.101339.
+4. Gohari, M.R., Doggett, A., Patte, K.A., Ferro, M.A., Dubin, J.A., Hilario, C., and Leatherdale, S.T. (2024). Using random forest to identify correlates of depression symptoms among adolescents. Soc Psychiatry Psychiatr Epidemiol 59, 2063–2071. https://doi.org/10.1007/s00127-024-02695-1.
+

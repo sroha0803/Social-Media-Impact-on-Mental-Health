@@ -23,7 +23,7 @@ Our key components include data cleaning, exploratory data analysis, logistic re
 
 We are using the _Teen Mental Health Dataset_ from Kaggle, which contains survey responses from 1200 teenagers aged 13-19 who use Instagram, TikTok or both. Each teen has 12 predictors covering social media habits, lifestyle, academics and mental health, with the binary outcome depression_label. The data has no missing vales or duplicate rows, all values fall within their expected ranges, and the category labels are consistent, so we did not remove any rows. 
 
-
+![Categorical predictors](figures/12_categorical_predictors.png)
 
 Only 31 of the 1200 teens (2.6%) are labeled depressed. The three categorical predictors are evenly split. Gender is 615 male and 585 female. Platform is Instagram 411, TikTok 398 and both 391. Social interaction level is low 415, medium 416 and high 369.
 

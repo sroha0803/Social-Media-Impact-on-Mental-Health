@@ -9,11 +9,16 @@ We study whether combinations of social media use, sleep, stress and anxiety can
 ### Documentation:
 
 ### Introduction: 
+
 In 2024, about 1 in 6 U.S. teens aged 12 to 17 (15.4%, or 3.8 million) had a major depressive episode. In 2025, 1 in 3 high school students still felt sad or hopeless almost every day for two weeks or more. As CDC Deputy Director Dr. Jennifer Shuford put it, “progress is possible when schools, families, and communities work together to support young people.” Teen depression isn't a weakness or something that can be overcome with willpower. That's why our team wants to look at factors such as social media use, sleep, and others together so we can spot teens at risk of depression earlier and help intervene.
 
-What is the approach you propose to tackle the problem? What approaches make sense for this problem? Would they work well or not? Feel free to speculate here based on what we taught in class.
-Why is the approach a good approach compared with other competing methods? For example, did you find any reference for solving this problem previously? If there are, how does your approach differ from theirs?
+To explore this problem, we turn depression risk into a binary classification problem, using 13 features including social media use, sleep, stress, anxiety, lifestyle and demographics. We compare interpretable models such as logistic regression, lasso, LDA, against tree-based models such as decision tree, bagging, and random forest. We expect linear models to identify individual predictors and use trees to capture combinations of predictors. We decided to omit QDA from our overall analysis due to small sample size, but tested it anyways in the code.
+
+Earlier studies use regression. Kelly et al. (2019) used multivariate regression on data from almost 11000 14-year olds and found that heavier social media use was tied to poor sleep, low self-esteem, and online harassment, which in turn were tied to more depressive systems. More recent studies have used machine learning techniques such as random forests to find predictors of adolescent depression. Jiang et al. notes that most studies look at behaviors one at a time using only a few methods. Our approach differs by comparing interpretable and flexible models, so we can check whether different methods agree on the same factors. Furthermore, we also use AUC instead of accuracy to evaluate models, because we are working with a small sample size.
 What are the key components of my approach and results? Also, include any specific limitations.
+
+(Unfinished)
+Our key components include data cleaning, exploratory data analysis, logistic regression, lda, lasso, tree-based models. The main result is that xxx. Our main limitation is that we only have few depressed teens. Other limitations include self-reported data, possibly synthetic data, and that we can only make associational claims using our results. The findings may not apply to teens using other platforms, as the sample only comes from Instagram and TikTok users.
 
 ### Setup: Set up the stage for your experimental results.
 Describe the dataset, including its basic statistics.

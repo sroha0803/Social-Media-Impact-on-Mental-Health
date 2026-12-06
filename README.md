@@ -21,7 +21,9 @@ What are the key components of my approach and results? Also, include any specif
 Our key components include data cleaning, exploratory data analysis, logistic regression, lda, lasso, tree-based models. The main result is that xxx. Our main limitation is that we only have few depressed teens. Other limitations include self-reported data, possibly synthetic data, and that we can only make associational claims using our results. The findings may not apply to teens using other platforms, as the sample only comes from Instagram and TikTok users.
 
 ### Setup: Set up the stage for your experimental results.
-Describe the dataset, including its basic statistics.
+
+We are using the _Teen Mental Health Dataset_ from Kaggle, which contains survey responses from 1200 teenagers aged 13-19 who use Instagram, TikTok or both. Each teen has 12 predictors covering social media habits, lifestyle, academics and mental health, with the binary outcome depression_label. The data has no missing vales or duplicate rows, all values fall within their expected ranges, and the category labels are consistent, so we did not remove any rows.
+
 Describe the experimental setup, including what models you are going to run, what parameters you plan to use, and what computing environment you will execute on.
 Describe the problem setup (e.g., for neural networks, describe the network that you are going to use in the experiments).
 

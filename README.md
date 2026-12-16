@@ -1,6 +1,6 @@
 # Predicting Teen Depression from Daily Behaviors
 
-**DATASCI 347 Final Project** · Ken, Rohan, Chelsea, Felix
+**DATASCI 347 Final Project**: Ken, Rohan, Chelsea, Felix
 
 ## Abstract
 

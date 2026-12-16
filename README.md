@@ -24,8 +24,6 @@ We study whether combinations of social media use, sleep, stress, and anxiety ca
 
 The notebook uses Python 3 with pandas, numpy, scikit-learn, statsmodels, and matplotlib. All randomness is fixed with random_state = 0, so the results below are reproducible.
 
----
-
 ## Introduction
 
 ### The Problem
@@ -55,8 +53,6 @@ Our approach differs in two ways. First, **we compare many models on the same da
 The project has four parts: data cleaning and encoding, exploratory data analysis, linear models, and tree-based models, all evaluated with the same cross-validation. The main result is that every model identifies the same four factors (sleep, social media use, stress, and anxiety), and in this dataset depression appears only when all four are present together. Tree-based models capture this pattern best.
 
 The main limitations are the small number of depressed teens (31), observational and self-reported data that support associations rather than causal claims, a sample of only Instagram and TikTok users, and a depression label that follows a much cleaner pattern than real data, so performance would likely be lower on real teens.
-
----
 
 ## Setup
 
@@ -122,8 +118,6 @@ A decision tree splits the data on one feature at a time and predicts the majori
 
 The linear models use standardized features, so their coefficients are comparable across features. The tree-based models use the original values, since scaling doesn’t affect where trees split.
 
----
-
 ## Results
 
 ### Main Results
@@ -180,8 +174,6 @@ Boosting catches the most depressed teens at the default cutoff (29 of 31, with 
 
 **Cutoffs.** The 0.2 cutoff is a fixed illustration, not a tuned value. We used it for every model to show what happens when moving away from the default 0.5, which rarely suits an outcome with 2.6% prevalence.
 
----
-
 ## Discussion
 
 **Why tree-based models win.** Depression in this dataset appears only when all four cutoffs are crossed at once. A tree can express “high stress *and* short sleep *and* high anxiety *and* heavy social media use” directly through its splits, while logistic regression and LDA draw a single linear boundary, which can approximate that region but not match it. That’s why the linear models rank teens well (AUC about 0.98) but need a lower cutoff to catch them.
@@ -192,15 +184,11 @@ Boosting catches the most depressed teens at the default cutoff (29 of 31, with 
 
 **Limitations.** With 31 depressed teens (about 6 per fold), catching one more or one fewer changes recall by about 3 percentage points, and the differences between boosting, bagging, and the random forest are only one or two teens. The data are observational and self-reported, so we can show which behaviors go with lower risk, not that changing them would lower it. The sample includes only Instagram and TikTok users aged 13–19, so the findings may not apply to other teens or platforms.
 
----
-
 ## Conclusion
 
 We compared seven models, from logistic regression to boosting, for identifying teens at risk of depression from 13 features. Every model identified the same four factors: sleep, anxiety, stress, and social media use. In this dataset, depression appears only when a teen has high stress, high anxiety, short sleep, and heavy social media use all at once, a pattern the decision tree states directly as a rule. Sleep and social media use are the changeable factors: high-stress, high-anxiety teens with enough sleep or lighter social media use were not depressed. Tree-based models performed best, with boosting catching 29 of 31 depressed teens at the default cutoff with no false alarms.
 
 As next steps, we would use a larger sample with more depressed teens, add factors such as home life, school connectedness, and cyberbullying, test the approach on real survey data, and include teens who use other platforms, such as X, Snapchat, or YouTube.
-
----
 
 ## References
 

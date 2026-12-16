@@ -12,9 +12,10 @@ We study whether combinations of social media use, sleep, stress, and anxiety ca
 |---|---|
 | README.md | Project documentation (this file) |
 | FinalProject.ipynb | All code: data cleaning, EDA, models, and model comparison |
-| Teen_Mental_Health_Dataset.csv | Raw data from Kaggle |
-| clean.csv | Encoded data, written by the notebook |
+| data/raw/Teen_Mental_Health_Dataset.csv | Raw data from Kaggle |
+| data/processed/clean.csv | Encoded data, written by the notebook |
 | figures/ | Plots used in this README, written by the notebook |
+| required-libraries.txt | Python packages needed to run the notebook |
 
 ## How to Run
 

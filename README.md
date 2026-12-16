@@ -19,11 +19,12 @@ We study whether combinations of social media use, sleep, stress, and anxiety ca
 
 ## How to Run
 
-1. Open FinalProject.ipynb in Google Colab or Jupyter.
-2. Put Teen_Mental_Health_Dataset.csv in the folder the notebook reads from, which is set by the data path at the top of the notebook.
-3. Run all cells from top to bottom. The notebook writes clean.csv and saves every figure to the figures folder. The full run takes about 20 minutes, mostly for the boosting grid search.
+1. Clone this repository and install the required packages with `pip install -r required-libraries.txt`.
+2. Open FinalProject.ipynb in Jupyter or Google Colab.
+3. The notebook currently reads and writes files in our team's Google Drive. To run it from this repository, skip the Drive mount cell and change the file paths in the data-loading and saving cells to data/raw/Teen_Mental_Health_Dataset.csv and data/processed/clean.csv, and set FIG to "figures/".
+4. Run all cells from top to bottom. The full run takes about 20 minutes, mostly for the boosting grid search.
 
-The notebook uses Python 3 with pandas, numpy, scikit-learn, statsmodels, and matplotlib. All randomness is fixed with random_state = 0, so the results below are reproducible.
+All randomness is fixed with random_state = 0, so the results below are reproducible.
 
 ## Introduction
 
